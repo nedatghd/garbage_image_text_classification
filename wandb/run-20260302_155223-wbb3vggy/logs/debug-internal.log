@@ -1,0 +1,11 @@
+{"time":"2026-02-28T17:16:42.1467944-07:00","level":"INFO","msg":"stream: starting","core version":"0.25.0"}
+{"time":"2026-02-28T17:16:42.8198318-07:00","level":"INFO","msg":"stream: created new stream","id":"rsr742lx"}
+{"time":"2026-02-28T17:16:42.8203435-07:00","level":"INFO","msg":"handler: started","stream_id":"rsr742lx"}
+{"time":"2026-02-28T17:16:42.8277146-07:00","level":"INFO","msg":"stream: started","id":"rsr742lx"}
+{"time":"2026-02-28T17:16:42.8277146-07:00","level":"INFO","msg":"writer: started","stream_id":"rsr742lx"}
+{"time":"2026-02-28T17:16:42.8277146-07:00","level":"INFO","msg":"sender: started","stream_id":"rsr742lx"}
+{"time":"2026-02-28T18:38:22.6741664-07:00","level":"INFO","msg":"stream: closing","id":"rsr742lx"}
+{"time":"2026-02-28T18:38:23.3058474-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-02-28T18:38:23.5329712-07:00","level":"INFO","msg":"handler: closed","stream_id":"rsr742lx"}
+{"time":"2026-02-28T18:38:23.5336316-07:00","level":"INFO","msg":"sender: closed","stream_id":"rsr742lx"}
+{"time":"2026-02-28T18:38:23.5336316-07:00","level":"INFO","msg":"stream: closed","id":"rsr742lx"}
