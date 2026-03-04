@@ -1,0 +1,26 @@
+=== Final Test Results ===
+
+Overall Accuracy: 0.8651
+
+Class-wise Accuracy:
+Class Black: 0.7223
+Class Blue: 0.9365
+Class Green: 0.9512
+Class TTR: 0.8099
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       Black       0.82      0.72      0.77       695
+        Blue       0.81      0.94      0.87      1086
+       Green       0.93      0.95      0.94       799
+         TTR       0.92      0.81      0.86       852
+
+    accuracy                           0.87      3432
+   macro avg       0.87      0.85      0.86      3432
+weighted avg       0.87      0.87      0.86      3432
+
+
+Inference Time:
+Total inference time: 128.3694 sec
+Avg time per sample: 0.037404 sec

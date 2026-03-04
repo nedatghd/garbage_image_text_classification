@@ -1,0 +1,29 @@
+=== Evaluation Results ===
+
+Overall Accuracy: 0.8692
+
+Class-wise Accuracy:
+Class Black: 0.7482
+Class Blue: 0.9190
+Class Green: 0.9412
+Class TTR: 0.8369
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       Black       0.82      0.75      0.78       695
+        Blue       0.83      0.92      0.87      1086
+       Green       0.93      0.94      0.94       799
+         TTR       0.90      0.84      0.87       852
+
+    accuracy                           0.87      3432
+   macro avg       0.87      0.86      0.86      3432
+weighted avg       0.87      0.87      0.87      3432
+
+
+=== Inference Time (CUDA synchronized) ===
+Total inference time: 156.1230 seconds
+Total samples: 3432
+Total batches: 429
+Average time per sample: 0.045490 seconds
+Average time per batch: 0.363923 seconds
