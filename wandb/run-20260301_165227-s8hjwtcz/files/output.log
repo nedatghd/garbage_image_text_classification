@@ -1,0 +1,235 @@
+The code is running on : cuda
+Stage 2: Fine-tuning all weights
+ImageModel weight is trainable: True
+TextModel weight is trainable: True
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\optim\lr_scheduler.py:60: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Loading Stage 1 checkpoint from saved_model_mobilenet_v3_large\best_model_s1.pt
+
+=== Epoch 1/5 ===
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\transformers\models\distilbert\modeling_distilbert.py:392: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+Batch [20/727] Loss: 0.8912
+Batch [40/727] Loss: 0.3213
+Batch [60/727] Loss: 0.5030
+Batch [80/727] Loss: 0.4625
+Batch [100/727] Loss: 0.4212
+Batch [120/727] Loss: 0.6839
+Batch [140/727] Loss: 0.6320
+Batch [160/727] Loss: 0.6124
+Batch [180/727] Loss: 0.4232
+Batch [200/727] Loss: 0.3956
+Batch [220/727] Loss: 0.5465
+Batch [240/727] Loss: 0.3649
+Batch [260/727] Loss: 0.3116
+Batch [280/727] Loss: 0.9914
+Batch [300/727] Loss: 0.4239
+Batch [320/727] Loss: 0.3721
+Batch [340/727] Loss: 0.4616
+Batch [360/727] Loss: 0.3505
+Batch [380/727] Loss: 0.4499
+Batch [400/727] Loss: 0.4472
+Batch [420/727] Loss: 0.6586
+Batch [440/727] Loss: 0.3711
+Batch [460/727] Loss: 0.4821
+Batch [480/727] Loss: 0.3310
+Batch [500/727] Loss: 0.4862
+Batch [520/727] Loss: 0.3522
+Batch [540/727] Loss: 0.5430
+Batch [560/727] Loss: 0.4428
+Batch [580/727] Loss: 0.2841
+Batch [600/727] Loss: 0.7717
+Batch [620/727] Loss: 0.3499
+Batch [640/727] Loss: 0.2950
+Batch [660/727] Loss: 0.6338
+Batch [680/727] Loss: 0.3831
+Batch [700/727] Loss: 0.4644
+Batch [720/727] Loss: 0.6922
+LR after epoch 1: 0.000020
+Epoch [1/5] completed in 8.57 minutes
+Train Loss: 0.4812, Train Acc: 0.8820
+Val Loss: 0.4305, Val Acc: 0.9006
+Saved best model to saved_model_mobilenet_v3_large\best_model_s2.pt
+Plots saved to saved_model_mobilenet_v3_large\plots_s2
+
+=== Epoch 2/5 ===
+Batch [20/727] Loss: 0.3202
+Batch [40/727] Loss: 0.5419
+Batch [60/727] Loss: 0.3853
+Batch [80/727] Loss: 0.3803
+Batch [100/727] Loss: 0.4634
+Batch [120/727] Loss: 0.5168
+Batch [140/727] Loss: 0.3265
+Batch [160/727] Loss: 0.6082
+Batch [180/727] Loss: 0.3130
+Batch [200/727] Loss: 0.5088
+Batch [220/727] Loss: 0.4849
+Batch [240/727] Loss: 0.2976
+Batch [260/727] Loss: 0.2831
+Batch [280/727] Loss: 0.2542
+Batch [300/727] Loss: 0.3647
+Batch [320/727] Loss: 0.5246
+Batch [340/727] Loss: 0.3944
+Batch [360/727] Loss: 0.5677
+Batch [380/727] Loss: 0.2794
+Batch [400/727] Loss: 0.3156
+Batch [420/727] Loss: 0.5567
+Batch [440/727] Loss: 0.7724
+Batch [460/727] Loss: 0.5222
+Batch [480/727] Loss: 0.6241
+Batch [500/727] Loss: 0.5212
+Batch [520/727] Loss: 0.4280
+Batch [540/727] Loss: 0.4299
+Batch [560/727] Loss: 0.3499
+Batch [580/727] Loss: 0.4472
+Batch [600/727] Loss: 0.2991
+Batch [620/727] Loss: 0.3150
+Batch [640/727] Loss: 0.3164
+Batch [660/727] Loss: 0.3057
+Batch [680/727] Loss: 0.3326
+Batch [700/727] Loss: 0.3300
+Batch [720/727] Loss: 0.5239
+LR after epoch 2: 0.000020
+Epoch [2/5] completed in 8.53 minutes
+Train Loss: 0.4332, Train Acc: 0.9088
+Val Loss: 0.4279, Val Acc: 0.8956
+Saved best model to saved_model_mobilenet_v3_large\best_model_s2.pt
+Plots saved to saved_model_mobilenet_v3_large\plots_s2
+
+=== Epoch 3/5 ===
+Batch [20/727] Loss: 0.2877
+Batch [40/727] Loss: 0.4560
+Batch [60/727] Loss: 0.3898
+Batch [80/727] Loss: 0.3600
+Batch [100/727] Loss: 0.2663
+Batch [120/727] Loss: 0.3307
+Batch [140/727] Loss: 0.4975
+Batch [160/727] Loss: 0.3996
+Batch [180/727] Loss: 0.3537
+Batch [200/727] Loss: 0.4561
+Batch [220/727] Loss: 0.5913
+Batch [240/727] Loss: 0.5594
+Batch [260/727] Loss: 0.6062
+Batch [280/727] Loss: 0.4674
+Batch [300/727] Loss: 0.3495
+Batch [320/727] Loss: 0.4446
+Batch [340/727] Loss: 0.3269
+Batch [360/727] Loss: 0.3097
+Batch [380/727] Loss: 0.5978
+Batch [400/727] Loss: 0.5191
+Batch [420/727] Loss: 0.4908
+Batch [440/727] Loss: 0.4830
+Batch [460/727] Loss: 0.2532
+Batch [480/727] Loss: 0.4195
+Batch [500/727] Loss: 0.4188
+Batch [520/727] Loss: 0.2761
+Batch [540/727] Loss: 0.3401
+Batch [560/727] Loss: 0.3787
+Batch [580/727] Loss: 0.3606
+Batch [600/727] Loss: 0.4031
+Batch [620/727] Loss: 0.5506
+Batch [640/727] Loss: 0.6428
+Batch [660/727] Loss: 0.4706
+Batch [680/727] Loss: 0.6211
+Batch [700/727] Loss: 0.4868
+Batch [720/727] Loss: 0.2680
+LR after epoch 3: 0.000020
+Epoch [3/5] completed in 6.99 minutes
+Train Loss: 0.4028, Train Acc: 0.9199
+Val Loss: 0.4201, Val Acc: 0.9050
+Saved best model to saved_model_mobilenet_v3_large\best_model_s2.pt
+Plots saved to saved_model_mobilenet_v3_large\plots_s2
+
+=== Epoch 4/5 ===
+Batch [20/727] Loss: 0.3998
+Batch [40/727] Loss: 0.2716
+Batch [60/727] Loss: 0.2900
+Batch [80/727] Loss: 0.5911
+Batch [100/727] Loss: 0.4717
+Batch [120/727] Loss: 0.5855
+Batch [140/727] Loss: 0.3616
+Batch [160/727] Loss: 0.4195
+Batch [180/727] Loss: 0.3625
+Batch [200/727] Loss: 0.3159
+Batch [220/727] Loss: 0.4039
+Batch [240/727] Loss: 0.2530
+Batch [260/727] Loss: 0.4813
+Batch [280/727] Loss: 0.4552
+Batch [300/727] Loss: 0.3379
+Batch [320/727] Loss: 0.2430
+Batch [340/727] Loss: 0.4464
+Batch [360/727] Loss: 0.4223
+Batch [380/727] Loss: 0.2581
+Batch [400/727] Loss: 0.2542
+Batch [420/727] Loss: 0.3308
+Batch [440/727] Loss: 0.4013
+Batch [460/727] Loss: 0.3158
+Batch [480/727] Loss: 0.3506
+Batch [500/727] Loss: 0.4961
+Batch [520/727] Loss: 0.5546
+Batch [540/727] Loss: 0.6697
+Batch [560/727] Loss: 0.3296
+Batch [580/727] Loss: 0.6198
+Batch [600/727] Loss: 0.2543
+Batch [620/727] Loss: 0.2840
+Batch [640/727] Loss: 0.5817
+Batch [660/727] Loss: 0.3310
+Batch [680/727] Loss: 0.3487
+Batch [700/727] Loss: 0.2974
+Batch [720/727] Loss: 0.2746
+LR after epoch 4: 0.000020
+Epoch [4/5] completed in 6.94 minutes
+Train Loss: 0.3881, Train Acc: 0.9279
+Val Loss: 0.4263, Val Acc: 0.9022
+Early stopping counter: 1/5
+Plots saved to saved_model_mobilenet_v3_large\plots_s2
+
+=== Epoch 5/5 ===
+Batch [20/727] Loss: 0.2848
+Batch [40/727] Loss: 0.2615
+Batch [60/727] Loss: 0.4030
+Batch [80/727] Loss: 0.2575
+Batch [100/727] Loss: 0.3312
+Batch [120/727] Loss: 0.4114
+Batch [140/727] Loss: 0.2548
+Batch [160/727] Loss: 0.3225
+Batch [180/727] Loss: 0.4227
+Batch [200/727] Loss: 0.5915
+Batch [220/727] Loss: 0.4384
+Batch [240/727] Loss: 0.5089
+Batch [260/727] Loss: 0.3112
+Batch [280/727] Loss: 0.2682
+Batch [300/727] Loss: 0.3017
+Batch [320/727] Loss: 0.3998
+Batch [340/727] Loss: 0.3590
+Batch [360/727] Loss: 0.2853
+Batch [380/727] Loss: 0.2980
+Batch [400/727] Loss: 0.3675
+Batch [420/727] Loss: 0.5697
+Batch [440/727] Loss: 0.5043
+Batch [460/727] Loss: 0.2855
+Batch [480/727] Loss: 0.6030
+Batch [500/727] Loss: 0.8039
+Batch [520/727] Loss: 0.2518
+Batch [540/727] Loss: 0.4284
+Batch [560/727] Loss: 0.2928
+Batch [580/727] Loss: 0.3521
+Batch [600/727] Loss: 0.5448
+Batch [620/727] Loss: 0.4895
+Batch [640/727] Loss: 0.2524
+Batch [660/727] Loss: 0.3341
+Batch [680/727] Loss: 0.6763
+Batch [700/727] Loss: 0.3688
+Batch [720/727] Loss: 0.2312
+LR after epoch 5: 0.000020
+Epoch [5/5] completed in 6.86 minutes
+Train Loss: 0.3658, Train Acc: 0.9383
+Val Loss: 0.4283, Val Acc: 0.9050
+Early stopping counter: 2/5
+Plots saved to saved_model_mobilenet_v3_large\plots_s2
+
+========== Starting Final Test Evaluation ==========
+
+========== Final Test Completed ==========
+Overall Test Accuracy: 0.8651
+Results saved to: test_result_mobilenet_v3_large\evaluation_results_mobilenet_v3_large.txt

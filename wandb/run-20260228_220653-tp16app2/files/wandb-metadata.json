@@ -1,0 +1,54 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.9.21",
+  "startedAt":  "2026-03-01T05:06:53.624746Z",
+  "args":  [
+    "--epochs",
+    "8",
+    "--batch_size",
+    "16",
+    "--lr",
+    "2e-5",
+    "--weight_decay",
+    "5e-6",
+    "--label_smoothing",
+    "0.05",
+    "--tokenizer_name",
+    "distilbert-base-uncased",
+    "--image_backbone",
+    "vit_b_16",
+    "--stage",
+    "s2"
+  ],
+  "program":  "E:\\ENSF617\\Assignment 2\\train_test_wandb.py",
+  "codePath":  "train_test_wandb.py",
+  "codePathLocal":  "train_test_wandb.py",
+  "email":  "m.neda.t75@gmail.com",
+  "root":  "E:\\ENSF617\\Assignment 2",
+  "host":  "Nora",
+  "executable":  "C:\\Users\\mneda\\.conda\\envs\\ntghd\\python.exe",
+  "cpu_count":  14,
+  "cpu_count_logical":  20,
+  "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "230685667328",
+      "used":  "170001342464"
+    }
+  },
+  "memory":  {
+    "total":  "16788893696"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "cudaCores":  3072,
+      "architecture":  "Ada",
+      "uuid":  "GPU-316064af-cf4d-63ed-a0d0-c176c9af9d02"
+    }
+  ],
+  "cudaVersion":  "12.7",
+  "writerId":  "3f583kdalsp0yir1nyd9waqcd3dsmvcp"
+}

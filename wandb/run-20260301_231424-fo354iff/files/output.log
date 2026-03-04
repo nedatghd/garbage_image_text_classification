@@ -1,0 +1,38 @@
+The code is running on : cuda
+Stage 1: Freezing image & text backbones
+ImageModel weight is trainable: False
+TextModel weight is trainable: False
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\optim\lr_scheduler.py:60: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+
+=== Epoch 1/20 ===
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\functional.py:5560: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 345, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 178, in main
+    train_loss, train_acc = train_one_epoch(
+  File "E:\ENSF617\Assignment 2\utils.py", line 110, in train_one_epoch
+    outputs = fusion_model(img_feat, txt_feat)
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1603, in _call_impl
+    result = forward_call(*args, **kwargs)
+  File "E:\ENSF617\Assignment 2\model.py", line 235, in forward
+    attn_weights = F.softmax(attn_scores, dim=-1)  # [bs, 2, 2]
+NameError: name 'F' is not defined
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 345, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 178, in main
+    train_loss, train_acc = train_one_epoch(
+  File "E:\ENSF617\Assignment 2\utils.py", line 110, in train_one_epoch
+    outputs = fusion_model(img_feat, txt_feat)
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1603, in _call_impl
+    result = forward_call(*args, **kwargs)
+  File "E:\ENSF617\Assignment 2\model.py", line 235, in forward
+    attn_weights = F.softmax(attn_scores, dim=-1)  # [bs, 2, 2]
+NameError: name 'F' is not defined

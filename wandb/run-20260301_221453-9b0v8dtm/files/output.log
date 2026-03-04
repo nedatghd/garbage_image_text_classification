@@ -1,0 +1,235 @@
+The code is running on : cuda
+Stage 2: Fine-tuning all weights
+ImageModel weight is trainable: True
+TextModel weight is trainable: True
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\optim\lr_scheduler.py:60: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Loading Stage 1 checkpoint from saved_model_densenet121\best_model_s1.pt
+
+=== Epoch 1/5 ===
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\transformers\models\distilbert\modeling_distilbert.py:392: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+Batch [20/727] Loss: 0.5144
+Batch [40/727] Loss: 0.5001
+Batch [60/727] Loss: 0.3280
+Batch [80/727] Loss: 0.3999
+Batch [100/727] Loss: 0.4844
+Batch [120/727] Loss: 0.5487
+Batch [140/727] Loss: 0.4074
+Batch [160/727] Loss: 0.4096
+Batch [180/727] Loss: 0.2831
+Batch [200/727] Loss: 0.3273
+Batch [220/727] Loss: 0.4769
+Batch [240/727] Loss: 0.2718
+Batch [260/727] Loss: 0.4557
+Batch [280/727] Loss: 0.4529
+Batch [300/727] Loss: 0.4680
+Batch [320/727] Loss: 0.4754
+Batch [340/727] Loss: 0.3761
+Batch [360/727] Loss: 0.7216
+Batch [380/727] Loss: 0.3231
+Batch [400/727] Loss: 0.7329
+Batch [420/727] Loss: 0.6576
+Batch [440/727] Loss: 0.3780
+Batch [460/727] Loss: 0.6315
+Batch [480/727] Loss: 0.3020
+Batch [500/727] Loss: 0.2907
+Batch [520/727] Loss: 0.3393
+Batch [540/727] Loss: 0.4137
+Batch [560/727] Loss: 0.4141
+Batch [580/727] Loss: 0.4585
+Batch [600/727] Loss: 0.8583
+Batch [620/727] Loss: 0.4169
+Batch [640/727] Loss: 0.4991
+Batch [660/727] Loss: 0.6154
+Batch [680/727] Loss: 0.3911
+Batch [700/727] Loss: 0.4103
+Batch [720/727] Loss: 0.5708
+LR after epoch 1: 0.000020
+Epoch [1/5] completed in 8.47 minutes
+Train Loss: 0.4746, Train Acc: 0.8843
+Val Loss: 0.4419, Val Acc: 0.8939
+Saved best model to saved_model_densenet121\best_model_s2.pt
+Plots saved to saved_model_densenet121\plots_s2
+
+=== Epoch 2/5 ===
+Batch [20/727] Loss: 0.3188
+Batch [40/727] Loss: 0.3196
+Batch [60/727] Loss: 0.4607
+Batch [80/727] Loss: 0.5788
+Batch [100/727] Loss: 0.6399
+Batch [120/727] Loss: 0.2529
+Batch [140/727] Loss: 0.3554
+Batch [160/727] Loss: 0.3342
+Batch [180/727] Loss: 0.3377
+Batch [200/727] Loss: 0.4800
+Batch [220/727] Loss: 0.3929
+Batch [240/727] Loss: 0.3716
+Batch [260/727] Loss: 0.4630
+Batch [280/727] Loss: 0.4360
+Batch [300/727] Loss: 0.3944
+Batch [320/727] Loss: 0.3098
+Batch [340/727] Loss: 0.5540
+Batch [360/727] Loss: 0.3030
+Batch [380/727] Loss: 0.4179
+Batch [400/727] Loss: 0.5275
+Batch [420/727] Loss: 0.5711
+Batch [440/727] Loss: 0.2847
+Batch [460/727] Loss: 0.3342
+Batch [480/727] Loss: 0.3096
+Batch [500/727] Loss: 0.3934
+Batch [520/727] Loss: 0.7483
+Batch [540/727] Loss: 0.3540
+Batch [560/727] Loss: 0.4679
+Batch [580/727] Loss: 0.4022
+Batch [600/727] Loss: 0.3592
+Batch [620/727] Loss: 0.3297
+Batch [640/727] Loss: 1.0089
+Batch [660/727] Loss: 0.3820
+Batch [680/727] Loss: 0.4240
+Batch [700/727] Loss: 0.3872
+Batch [720/727] Loss: 0.2945
+LR after epoch 2: 0.000020
+Epoch [2/5] completed in 8.47 minutes
+Train Loss: 0.4277, Train Acc: 0.9072
+Val Loss: 0.4274, Val Acc: 0.8994
+Saved best model to saved_model_densenet121\best_model_s2.pt
+Plots saved to saved_model_densenet121\plots_s2
+
+=== Epoch 3/5 ===
+Batch [20/727] Loss: 0.3692
+Batch [40/727] Loss: 0.3653
+Batch [60/727] Loss: 0.3472
+Batch [80/727] Loss: 0.3218
+Batch [100/727] Loss: 0.5890
+Batch [120/727] Loss: 0.3844
+Batch [140/727] Loss: 0.3562
+Batch [160/727] Loss: 0.2910
+Batch [180/727] Loss: 0.3665
+Batch [200/727] Loss: 0.3442
+Batch [220/727] Loss: 0.3160
+Batch [240/727] Loss: 0.5359
+Batch [260/727] Loss: 0.2742
+Batch [280/727] Loss: 0.3993
+Batch [300/727] Loss: 0.5516
+Batch [320/727] Loss: 0.2736
+Batch [340/727] Loss: 0.3175
+Batch [360/727] Loss: 0.4461
+Batch [380/727] Loss: 0.3474
+Batch [400/727] Loss: 0.3340
+Batch [420/727] Loss: 0.4555
+Batch [440/727] Loss: 0.3660
+Batch [460/727] Loss: 0.4134
+Batch [480/727] Loss: 0.6841
+Batch [500/727] Loss: 0.3044
+Batch [520/727] Loss: 0.3944
+Batch [540/727] Loss: 0.2685
+Batch [560/727] Loss: 0.2794
+Batch [580/727] Loss: 0.3265
+Batch [600/727] Loss: 0.7863
+Batch [620/727] Loss: 0.3070
+Batch [640/727] Loss: 0.2311
+Batch [660/727] Loss: 0.2622
+Batch [680/727] Loss: 0.3203
+Batch [700/727] Loss: 0.4809
+Batch [720/727] Loss: 0.5845
+LR after epoch 3: 0.000020
+Epoch [3/5] completed in 9.27 minutes
+Train Loss: 0.3983, Train Acc: 0.9214
+Val Loss: 0.4293, Val Acc: 0.9056
+Early stopping counter: 1/5
+Plots saved to saved_model_densenet121\plots_s2
+
+=== Epoch 4/5 ===
+Batch [20/727] Loss: 0.2995
+Batch [40/727] Loss: 0.2819
+Batch [60/727] Loss: 0.3151
+Batch [80/727] Loss: 0.2924
+Batch [100/727] Loss: 0.2496
+Batch [120/727] Loss: 0.3585
+Batch [140/727] Loss: 0.6107
+Batch [160/727] Loss: 0.2570
+Batch [180/727] Loss: 0.2890
+Batch [200/727] Loss: 0.3168
+Batch [220/727] Loss: 0.5011
+Batch [240/727] Loss: 0.4416
+Batch [260/727] Loss: 0.2830
+Batch [280/727] Loss: 0.3124
+Batch [300/727] Loss: 0.2812
+Batch [320/727] Loss: 0.2601
+Batch [340/727] Loss: 0.3984
+Batch [360/727] Loss: 0.5707
+Batch [380/727] Loss: 0.4222
+Batch [400/727] Loss: 0.3462
+Batch [420/727] Loss: 0.3271
+Batch [440/727] Loss: 0.2375
+Batch [460/727] Loss: 0.3668
+Batch [480/727] Loss: 0.5722
+Batch [500/727] Loss: 0.4317
+Batch [520/727] Loss: 0.4547
+Batch [540/727] Loss: 0.3571
+Batch [560/727] Loss: 0.4468
+Batch [580/727] Loss: 0.2473
+Batch [600/727] Loss: 0.6086
+Batch [620/727] Loss: 0.4642
+Batch [640/727] Loss: 0.2896
+Batch [660/727] Loss: 0.2758
+Batch [680/727] Loss: 0.3864
+Batch [700/727] Loss: 0.2879
+Batch [720/727] Loss: 0.2374
+LR after epoch 4: 0.000020
+Epoch [4/5] completed in 8.37 minutes
+Train Loss: 0.3748, Train Acc: 0.9340
+Val Loss: 0.4275, Val Acc: 0.9050
+Early stopping counter: 2/5
+Plots saved to saved_model_densenet121\plots_s2
+
+=== Epoch 5/5 ===
+Batch [20/727] Loss: 0.3537
+Batch [40/727] Loss: 0.2496
+Batch [60/727] Loss: 0.2464
+Batch [80/727] Loss: 0.3090
+Batch [100/727] Loss: 0.2326
+Batch [120/727] Loss: 0.2469
+Batch [140/727] Loss: 0.3512
+Batch [160/727] Loss: 0.4027
+Batch [180/727] Loss: 0.6122
+Batch [200/727] Loss: 0.2334
+Batch [220/727] Loss: 0.2935
+Batch [240/727] Loss: 0.3961
+Batch [260/727] Loss: 0.2593
+Batch [280/727] Loss: 0.3294
+Batch [300/727] Loss: 0.4023
+Batch [320/727] Loss: 0.3820
+Batch [340/727] Loss: 0.6971
+Batch [360/727] Loss: 0.2661
+Batch [380/727] Loss: 0.4501
+Batch [400/727] Loss: 0.2713
+Batch [420/727] Loss: 0.2674
+Batch [440/727] Loss: 0.3540
+Batch [460/727] Loss: 0.5648
+Batch [480/727] Loss: 0.4147
+Batch [500/727] Loss: 0.2835
+Batch [520/727] Loss: 0.2521
+Batch [540/727] Loss: 0.3080
+Batch [560/727] Loss: 0.4263
+Batch [580/727] Loss: 0.3238
+Batch [600/727] Loss: 0.2897
+Batch [620/727] Loss: 0.2805
+Batch [640/727] Loss: 0.4414
+Batch [660/727] Loss: 0.3043
+Batch [680/727] Loss: 0.4440
+Batch [700/727] Loss: 0.5007
+Batch [720/727] Loss: 0.3954
+LR after epoch 5: 0.000020
+Epoch [5/5] completed in 8.78 minutes
+Train Loss: 0.3572, Train Acc: 0.9413
+Val Loss: 0.4538, Val Acc: 0.9006
+Early stopping counter: 3/5
+Plots saved to saved_model_densenet121\plots_s2
+
+========== Starting Final Test Evaluation ==========
+
+========== Final Test Completed ==========
+Overall Test Accuracy: 0.8636
+Results saved to: test_result_densenet121\evaluation_results_densenet121.txt

@@ -1,0 +1,20 @@
+The code is running on : cuda
+Stage 1: Freezing image & text backbones
+ImageModel weight is trainable: False
+TextModel weight is trainable: False
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 344, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 125, in main
+    fusion_model = SimpleWeightedFusionClassifier(
+  File "E:\ENSF617\Assignment 2\model.py", line 273, in __init__
+    nn.Linear(feature_dim, 256),
+NameError: name 'feature_dim' is not defined
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 344, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 125, in main
+    fusion_model = SimpleWeightedFusionClassifier(
+  File "E:\ENSF617\Assignment 2\model.py", line 273, in __init__
+    nn.Linear(feature_dim, 256),
+NameError: name 'feature_dim' is not defined

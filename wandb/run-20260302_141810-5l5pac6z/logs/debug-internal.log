@@ -1,0 +1,12 @@
+{"time":"2026-03-02T14:18:12.3942641-07:00","level":"INFO","msg":"stream: starting","core version":"0.25.0"}
+{"time":"2026-03-02T14:18:12.9276229-07:00","level":"INFO","msg":"stream: created new stream","id":"5l5pac6z"}
+{"time":"2026-03-02T14:18:12.928148-07:00","level":"INFO","msg":"handler: started","stream_id":"5l5pac6z"}
+{"time":"2026-03-02T14:18:12.9343913-07:00","level":"INFO","msg":"stream: started","id":"5l5pac6z"}
+{"time":"2026-03-02T14:18:12.9343913-07:00","level":"INFO","msg":"sender: started","stream_id":"5l5pac6z"}
+{"time":"2026-03-02T14:18:12.9343913-07:00","level":"INFO","msg":"writer: started","stream_id":"5l5pac6z"}
+{"time":"2026-03-02T15:13:45.6761377-07:00","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/files/ntghd-calgary-university/vit_b_16_with_attention_fusion/5l5pac6z/file_stream","body":"\n<html><head>\n<meta http-equiv=\"content-type\" content=\"text/html;charset=utf-8\">\n<title>502 Server Error</title>\n</head>\n<body text=#000000 bgcolor=#ffffff>\n<h1>Error: Server Error</h1>\n<h2>The server encountered a temporary error and could not complete your request.<p>Please try again in 30 seconds.</h2>\n<h2></h2>\n</body></html>\n"}
+{"time":"2026-03-02T15:20:50.1914478-07:00","level":"INFO","msg":"stream: closing","id":"5l5pac6z"}
+{"time":"2026-03-02T15:20:53.1001908-07:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-03-02T15:20:53.3498024-07:00","level":"INFO","msg":"handler: closed","stream_id":"5l5pac6z"}
+{"time":"2026-03-02T15:20:53.3498024-07:00","level":"INFO","msg":"sender: closed","stream_id":"5l5pac6z"}
+{"time":"2026-03-02T15:20:53.3498024-07:00","level":"INFO","msg":"stream: closed","id":"5l5pac6z"}

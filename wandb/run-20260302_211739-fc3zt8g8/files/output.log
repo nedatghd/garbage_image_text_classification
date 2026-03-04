@@ -1,0 +1,235 @@
+The code is running on : cuda
+Stage 2: Fine-tuning all weights
+ImageModel weight is trainable: True
+TextModel weight is trainable: True
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\optim\lr_scheduler.py:60: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+Loading Stage 1 checkpoint from saved_model_learnable_modality_fusion_vit_b_16\best_model_s1.pt
+
+=== Epoch 1/5 ===
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\functional.py:5560: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+Batch [20/727] Loss: 0.7647
+Batch [40/727] Loss: 0.3248
+Batch [60/727] Loss: 0.3052
+Batch [80/727] Loss: 0.5687
+Batch [100/727] Loss: 0.4511
+Batch [120/727] Loss: 0.4528
+Batch [140/727] Loss: 0.4033
+Batch [160/727] Loss: 0.6128
+Batch [180/727] Loss: 0.6182
+Batch [200/727] Loss: 0.4788
+Batch [220/727] Loss: 0.6048
+Batch [240/727] Loss: 0.3509
+Batch [260/727] Loss: 0.6614
+Batch [280/727] Loss: 0.4873
+Batch [300/727] Loss: 0.3409
+Batch [320/727] Loss: 0.8851
+Batch [340/727] Loss: 0.4666
+Batch [360/727] Loss: 0.2530
+Batch [380/727] Loss: 0.3315
+Batch [400/727] Loss: 0.3237
+Batch [420/727] Loss: 0.2701
+Batch [440/727] Loss: 0.5354
+Batch [460/727] Loss: 0.3524
+Batch [480/727] Loss: 0.4499
+Batch [500/727] Loss: 0.3944
+Batch [520/727] Loss: 0.4529
+Batch [540/727] Loss: 0.4247
+Batch [560/727] Loss: 0.3662
+Batch [580/727] Loss: 0.7120
+Batch [600/727] Loss: 0.5292
+Batch [620/727] Loss: 0.4695
+Batch [640/727] Loss: 0.3382
+Batch [660/727] Loss: 0.4962
+Batch [680/727] Loss: 0.2929
+Batch [700/727] Loss: 0.4439
+Batch [720/727] Loss: 0.4937
+LR after epoch 1: 0.000020
+Epoch [1/5] completed in 11.81 minutes
+Train Loss: 0.4433, Train Acc: 0.9058
+Val Loss: 0.4671, Val Acc: 0.8956
+Saved best model to saved_model_learnable_modality_fusion_vit_b_16\best_model_s2.pt
+Plots saved to saved_model_learnable_modality_fusion_vit_b_16\plots_s2
+
+=== Epoch 2/5 ===
+Batch [20/727] Loss: 0.3184
+Batch [40/727] Loss: 0.4353
+Batch [60/727] Loss: 0.3451
+Batch [80/727] Loss: 0.3544
+Batch [100/727] Loss: 0.5124
+Batch [120/727] Loss: 0.2970
+Batch [140/727] Loss: 0.2909
+Batch [160/727] Loss: 0.4015
+Batch [180/727] Loss: 0.4424
+Batch [200/727] Loss: 0.2851
+Batch [220/727] Loss: 0.5438
+Batch [240/727] Loss: 0.2683
+Batch [260/727] Loss: 0.3668
+Batch [280/727] Loss: 0.2677
+Batch [300/727] Loss: 0.3345
+Batch [320/727] Loss: 0.3383
+Batch [340/727] Loss: 0.3407
+Batch [360/727] Loss: 0.3018
+Batch [380/727] Loss: 0.4370
+Batch [400/727] Loss: 0.3938
+Batch [420/727] Loss: 0.5454
+Batch [440/727] Loss: 0.5347
+Batch [460/727] Loss: 0.3746
+Batch [480/727] Loss: 0.3411
+Batch [500/727] Loss: 0.3570
+Batch [520/727] Loss: 0.4631
+Batch [540/727] Loss: 0.5237
+Batch [560/727] Loss: 0.5024
+Batch [580/727] Loss: 0.2690
+Batch [600/727] Loss: 0.4883
+Batch [620/727] Loss: 0.3044
+Batch [640/727] Loss: 0.4738
+Batch [660/727] Loss: 0.4084
+Batch [680/727] Loss: 0.7072
+Batch [700/727] Loss: 0.3770
+Batch [720/727] Loss: 0.5824
+LR after epoch 2: 0.000020
+Epoch [2/5] completed in 11.07 minutes
+Train Loss: 0.4007, Train Acc: 0.9239
+Val Loss: 0.4597, Val Acc: 0.8989
+Saved best model to saved_model_learnable_modality_fusion_vit_b_16\best_model_s2.pt
+Plots saved to saved_model_learnable_modality_fusion_vit_b_16\plots_s2
+
+=== Epoch 3/5 ===
+Batch [20/727] Loss: 0.3047
+Batch [40/727] Loss: 0.4549
+Batch [60/727] Loss: 0.3079
+Batch [80/727] Loss: 0.2524
+Batch [100/727] Loss: 0.5435
+Batch [120/727] Loss: 0.3490
+Batch [140/727] Loss: 0.3016
+Batch [160/727] Loss: 0.4259
+Batch [180/727] Loss: 0.2425
+Batch [200/727] Loss: 0.3394
+Batch [220/727] Loss: 0.3354
+Batch [240/727] Loss: 0.2544
+Batch [260/727] Loss: 0.3188
+Batch [280/727] Loss: 0.3779
+Batch [300/727] Loss: 0.4597
+Batch [320/727] Loss: 0.3803
+Batch [340/727] Loss: 0.3431
+Batch [360/727] Loss: 0.2716
+Batch [380/727] Loss: 0.3065
+Batch [400/727] Loss: 0.3306
+Batch [420/727] Loss: 0.3374
+Batch [440/727] Loss: 0.4196
+Batch [460/727] Loss: 0.3939
+Batch [480/727] Loss: 0.3313
+Batch [500/727] Loss: 0.3141
+Batch [520/727] Loss: 0.3998
+Batch [540/727] Loss: 0.3145
+Batch [560/727] Loss: 0.3769
+Batch [580/727] Loss: 0.3239
+Batch [600/727] Loss: 0.3727
+Batch [620/727] Loss: 0.3427
+Batch [640/727] Loss: 0.5570
+Batch [660/727] Loss: 0.2965
+Batch [680/727] Loss: 0.2937
+Batch [700/727] Loss: 0.5712
+Batch [720/727] Loss: 0.5409
+LR after epoch 3: 0.000020
+Epoch [3/5] completed in 10.97 minutes
+Train Loss: 0.3671, Train Acc: 0.9419
+Val Loss: 0.4383, Val Acc: 0.9061
+Saved best model to saved_model_learnable_modality_fusion_vit_b_16\best_model_s2.pt
+Plots saved to saved_model_learnable_modality_fusion_vit_b_16\plots_s2
+
+=== Epoch 4/5 ===
+Batch [20/727] Loss: 0.2798
+Batch [40/727] Loss: 0.3109
+Batch [60/727] Loss: 0.3543
+Batch [80/727] Loss: 0.5005
+Batch [100/727] Loss: 0.2704
+Batch [120/727] Loss: 0.3608
+Batch [140/727] Loss: 0.3432
+Batch [160/727] Loss: 0.2580
+Batch [180/727] Loss: 0.3346
+Batch [200/727] Loss: 0.3294
+Batch [220/727] Loss: 0.4428
+Batch [240/727] Loss: 0.2264
+Batch [260/727] Loss: 0.3812
+Batch [280/727] Loss: 0.3151
+Batch [300/727] Loss: 0.4183
+Batch [320/727] Loss: 0.3468
+Batch [340/727] Loss: 0.3947
+Batch [360/727] Loss: 0.2914
+Batch [380/727] Loss: 0.3111
+Batch [400/727] Loss: 0.2857
+Batch [420/727] Loss: 0.2807
+Batch [440/727] Loss: 0.2286
+Batch [460/727] Loss: 0.3304
+Batch [480/727] Loss: 0.2506
+Batch [500/727] Loss: 0.3732
+Batch [520/727] Loss: 0.2957
+Batch [540/727] Loss: 0.3213
+Batch [560/727] Loss: 0.3131
+Batch [580/727] Loss: 0.2703
+Batch [600/727] Loss: 0.2507
+Batch [620/727] Loss: 0.4062
+Batch [640/727] Loss: 0.3601
+Batch [660/727] Loss: 0.3532
+Batch [680/727] Loss: 0.5571
+Batch [700/727] Loss: 0.4278
+Batch [720/727] Loss: 0.4629
+LR after epoch 4: 0.000020
+Epoch [4/5] completed in 12.47 minutes
+Train Loss: 0.3465, Train Acc: 0.9513
+Val Loss: 0.4687, Val Acc: 0.8978
+Early stopping counter: 1/5
+Plots saved to saved_model_learnable_modality_fusion_vit_b_16\plots_s2
+
+=== Epoch 5/5 ===
+Batch [20/727] Loss: 0.3294
+Batch [40/727] Loss: 0.2682
+Batch [60/727] Loss: 0.2799
+Batch [80/727] Loss: 0.2856
+Batch [100/727] Loss: 0.2296
+Batch [120/727] Loss: 0.4843
+Batch [140/727] Loss: 0.3354
+Batch [160/727] Loss: 0.3140
+Batch [180/727] Loss: 0.6395
+Batch [200/727] Loss: 0.4004
+Batch [220/727] Loss: 0.3297
+Batch [240/727] Loss: 0.2523
+Batch [260/727] Loss: 0.4142
+Batch [280/727] Loss: 0.2839
+Batch [300/727] Loss: 0.2713
+Batch [320/727] Loss: 0.3066
+Batch [340/727] Loss: 0.2827
+Batch [360/727] Loss: 0.3174
+Batch [380/727] Loss: 0.2930
+Batch [400/727] Loss: 0.2464
+Batch [420/727] Loss: 0.3520
+Batch [440/727] Loss: 0.2928
+Batch [460/727] Loss: 0.2973
+Batch [480/727] Loss: 0.3355
+Batch [500/727] Loss: 0.2550
+Batch [520/727] Loss: 0.2789
+Batch [540/727] Loss: 0.3730
+Batch [560/727] Loss: 0.3319
+Batch [580/727] Loss: 0.3574
+Batch [600/727] Loss: 0.3817
+Batch [620/727] Loss: 0.2784
+Batch [640/727] Loss: 0.2488
+Batch [660/727] Loss: 0.4770
+Batch [680/727] Loss: 0.5553
+Batch [700/727] Loss: 0.4750
+Batch [720/727] Loss: 0.3013
+LR after epoch 5: 0.000020
+Epoch [5/5] completed in 11.00 minutes
+Train Loss: 0.3257, Train Acc: 0.9606
+Val Loss: 0.4784, Val Acc: 0.9022
+Early stopping counter: 2/5
+Plots saved to saved_model_learnable_modality_fusion_vit_b_16\plots_s2
+
+========== Starting Final Test Evaluation ==========
+
+========== Final Test Completed ==========
+Overall Test Accuracy: 0.8598
+Results saved to: test_result_learnable_modality_fusion_vit_b_16\evaluation_results_vit_b_16.txt

@@ -1,0 +1,94 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            ovdtdpx217hy3mup8trau0zci4e7elpv:
+                args:
+                    - --epochs
+                    - "20"
+                    - --batch_size
+                    - "16"
+                    - --lr
+                    - "1e-3"
+                    - --weight_decay
+                    - "2e-5"
+                    - --label_smoothing
+                    - "0.05"
+                    - --tokenizer_name
+                    - distilbert-base-uncased
+                    - --image_backbone
+                    - mobilenet_v3_large
+                    - --stage
+                    - s1
+                codePath: train_test_wandb.py
+                codePathLocal: train_test_wandb.py
+                cpu_count: 14
+                cpu_count_logical: 20
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "230685667328"
+                        used: "170004516864"
+                email: m.neda.t75@gmail.com
+                executable: C:\Users\mneda\.conda\envs\ntghd\python.exe
+                gpu: NVIDIA GeForce RTX 4060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 3072
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4060 Laptop GPU
+                      uuid: GPU-316064af-cf4d-63ed-a0d0-c176c9af9d02
+                host: Nora
+                memory:
+                    total: "16788893696"
+                os: Windows-10-10.0.26200-SP0
+                program: E:\ENSF617\Assignment 2\train_test_wandb.py
+                python: CPython 3.9.21
+                root: E:\ENSF617\Assignment 2
+                startedAt: "2026-03-01T18:25:56.050417Z"
+                writerId: ovdtdpx217hy3mup8trau0zci4e7elpv
+        m: []
+        python_version: 3.9.21
+        t:
+            "1":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 11
+                - 41
+                - 49
+                - 53
+            "2":
+                - 1
+                - 2
+                - 3
+                - 5
+                - 11
+                - 41
+                - 49
+                - 53
+            "3":
+                - 16
+            "4": 3.9.21
+            "5": 0.25.0
+            "6": 4.57.6
+            "8":
+                - 3
+            "12": 0.25.0
+            "13": windows-amd64
+Number of epochs:
+    value: 20
+batch_size:
+    value: 16
+image_backbone:
+    value: mobilenet_v3_large
+learning_rate:
+    value: 0.001
+stage:
+    value: s1
+tokenizer_name:
+    value: distilbert-base-uncased
+weight_decay:
+    value: 2e-05

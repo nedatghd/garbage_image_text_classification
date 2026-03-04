@@ -1,0 +1,24 @@
+The code is running on : cuda
+Stage 1: Freezing image & text backbones
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth" to C:\Users\mneda/.cache\torch\hub\checkpoints\mobilenet_v3_large-5c1a4163.pth
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 21.1M/21.1M [00:00<00:00, 42.0MB/s]
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 329, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 97, in main
+    image_model = ImageModel(backbone_name=args.image_backbone, feature_dim=args.image_feature_dim,
+  File "E:\ENSF617\Assignment 2\model.py", line 39, in __init__
+    backbone_out_dim = self.model.classifier.in_features
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1729, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'Sequential' object has no attribute 'in_features'
+Traceback (most recent call last):
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 329, in <module>
+    main()
+  File "E:\ENSF617\Assignment 2\train_test_wandb.py", line 97, in main
+    image_model = ImageModel(backbone_name=args.image_backbone, feature_dim=args.image_feature_dim,
+  File "E:\ENSF617\Assignment 2\model.py", line 39, in __init__
+    backbone_out_dim = self.model.classifier.in_features
+  File "C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\modules\module.py", line 1729, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'Sequential' object has no attribute 'in_features'

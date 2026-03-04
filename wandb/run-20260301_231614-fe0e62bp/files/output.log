@@ -1,0 +1,888 @@
+The code is running on : cuda
+Stage 1: Freezing image & text backbones
+ImageModel weight is trainable: False
+TextModel weight is trainable: False
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\optim\lr_scheduler.py:60: UserWarning: The verbose parameter is deprecated. Please use get_last_lr() to access the learning rate.
+  warnings.warn(
+
+=== Epoch 1/20 ===
+C:\Users\mneda\.conda\envs\ntghd\lib\site-packages\torch\nn\functional.py:5560: UserWarning: 1Torch was not compiled with flash attention. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\builder\windows\pytorch\aten\src\ATen\native\transformers\cuda\sdp_utils.cpp:555.)
+  attn_output = scaled_dot_product_attention(q, k, v, attn_mask, dropout_p, is_causal)
+Batch [20/727] Loss: 1.3330
+Batch [40/727] Loss: 0.9261
+Batch [60/727] Loss: 1.1637
+Batch [80/727] Loss: 1.0395
+Batch [100/727] Loss: 1.0448
+Batch [120/727] Loss: 1.3604
+Batch [140/727] Loss: 0.5459
+Batch [160/727] Loss: 1.1005
+Batch [180/727] Loss: 0.8974
+Batch [200/727] Loss: 0.6282
+Batch [220/727] Loss: 1.0129
+Batch [240/727] Loss: 0.8327
+Batch [260/727] Loss: 1.0823
+Batch [280/727] Loss: 0.5488
+Batch [300/727] Loss: 0.8578
+Batch [320/727] Loss: 0.5193
+Batch [340/727] Loss: 0.6061
+Batch [360/727] Loss: 0.9882
+Batch [380/727] Loss: 1.0804
+Batch [400/727] Loss: 0.5238
+Batch [420/727] Loss: 0.4959
+Batch [440/727] Loss: 0.5920
+Batch [460/727] Loss: 0.7901
+Batch [480/727] Loss: 0.4784
+Batch [500/727] Loss: 0.5601
+Batch [520/727] Loss: 0.5116
+Batch [540/727] Loss: 0.4436
+Batch [560/727] Loss: 0.5911
+Batch [580/727] Loss: 1.0056
+Batch [600/727] Loss: 0.4776
+Batch [620/727] Loss: 0.7793
+Batch [640/727] Loss: 0.8392
+Batch [660/727] Loss: 0.7642
+Batch [680/727] Loss: 0.5728
+Batch [700/727] Loss: 0.6880
+Batch [720/727] Loss: 0.7732
+LR after epoch 1: 0.001000
+Epoch [1/20] completed in 8.46 minutes
+Train Loss: 0.7699, Train Acc: 0.7549
+Val Loss: 0.5497, Val Acc: 0.8567
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 2/20 ===
+Batch [20/727] Loss: 0.6984
+Batch [40/727] Loss: 0.5715
+Batch [60/727] Loss: 0.6870
+Batch [80/727] Loss: 0.5317
+Batch [100/727] Loss: 0.8512
+Batch [120/727] Loss: 0.7521
+Batch [140/727] Loss: 0.8678
+Batch [160/727] Loss: 0.6611
+Batch [180/727] Loss: 0.4650
+Batch [200/727] Loss: 0.3675
+Batch [220/727] Loss: 0.7275
+Batch [240/727] Loss: 1.3868
+Batch [260/727] Loss: 1.0481
+Batch [280/727] Loss: 0.4378
+Batch [300/727] Loss: 0.4040
+Batch [320/727] Loss: 0.4380
+Batch [340/727] Loss: 0.6156
+Batch [360/727] Loss: 0.4274
+Batch [380/727] Loss: 0.6153
+Batch [400/727] Loss: 0.6853
+Batch [420/727] Loss: 0.9367
+Batch [440/727] Loss: 0.3964
+Batch [460/727] Loss: 0.4006
+Batch [480/727] Loss: 0.9386
+Batch [500/727] Loss: 0.4220
+Batch [520/727] Loss: 0.7164
+Batch [540/727] Loss: 0.4821
+Batch [560/727] Loss: 0.5742
+Batch [580/727] Loss: 0.4937
+Batch [600/727] Loss: 0.7425
+Batch [620/727] Loss: 0.4925
+Batch [640/727] Loss: 0.7989
+Batch [660/727] Loss: 0.5193
+Batch [680/727] Loss: 0.8853
+Batch [700/727] Loss: 0.8831
+Batch [720/727] Loss: 0.6202
+LR after epoch 2: 0.001000
+Epoch [2/20] completed in 8.36 minutes
+Train Loss: 0.6540, Train Acc: 0.8087
+Val Loss: 0.5361, Val Acc: 0.8594
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 3/20 ===
+Batch [20/727] Loss: 1.0755
+Batch [40/727] Loss: 0.4514
+Batch [60/727] Loss: 0.3984
+Batch [80/727] Loss: 0.9079
+Batch [100/727] Loss: 0.4844
+Batch [120/727] Loss: 1.0627
+Batch [140/727] Loss: 0.5807
+Batch [160/727] Loss: 0.7678
+Batch [180/727] Loss: 0.5336
+Batch [200/727] Loss: 0.6423
+Batch [220/727] Loss: 0.7720
+Batch [240/727] Loss: 1.0463
+Batch [260/727] Loss: 0.3528
+Batch [280/727] Loss: 0.6082
+Batch [300/727] Loss: 0.6407
+Batch [320/727] Loss: 0.8094
+Batch [340/727] Loss: 0.7473
+Batch [360/727] Loss: 0.4867
+Batch [380/727] Loss: 0.3701
+Batch [400/727] Loss: 0.5717
+Batch [420/727] Loss: 0.6838
+Batch [440/727] Loss: 0.6267
+Batch [460/727] Loss: 0.4533
+Batch [480/727] Loss: 0.6037
+Batch [500/727] Loss: 0.7998
+Batch [520/727] Loss: 0.4676
+Batch [540/727] Loss: 0.7471
+Batch [560/727] Loss: 0.7136
+Batch [580/727] Loss: 0.7342
+Batch [600/727] Loss: 0.7599
+Batch [620/727] Loss: 0.6315
+Batch [640/727] Loss: 0.5993
+Batch [660/727] Loss: 0.8759
+Batch [680/727] Loss: 0.5493
+Batch [700/727] Loss: 0.6817
+Batch [720/727] Loss: 0.6912
+LR after epoch 3: 0.001000
+Epoch [3/20] completed in 8.34 minutes
+Train Loss: 0.6378, Train Acc: 0.8221
+Val Loss: 0.5427, Val Acc: 0.8722
+Early stopping counter: 1/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 4/20 ===
+Batch [20/727] Loss: 0.7589
+Batch [40/727] Loss: 0.6707
+Batch [60/727] Loss: 0.5540
+Batch [80/727] Loss: 0.5182
+Batch [100/727] Loss: 0.6746
+Batch [120/727] Loss: 0.5621
+Batch [140/727] Loss: 0.7291
+Batch [160/727] Loss: 0.3813
+Batch [180/727] Loss: 0.8172
+Batch [200/727] Loss: 0.5791
+Batch [220/727] Loss: 1.0570
+Batch [240/727] Loss: 0.2856
+Batch [260/727] Loss: 0.3214
+Batch [280/727] Loss: 1.6480
+Batch [300/727] Loss: 0.5907
+Batch [320/727] Loss: 0.6589
+Batch [340/727] Loss: 0.5457
+Batch [360/727] Loss: 1.1035
+Batch [380/727] Loss: 0.6397
+Batch [400/727] Loss: 0.7224
+Batch [420/727] Loss: 0.6011
+Batch [440/727] Loss: 0.3706
+Batch [460/727] Loss: 0.3000
+Batch [480/727] Loss: 0.4167
+Batch [500/727] Loss: 0.6630
+Batch [520/727] Loss: 0.3332
+Batch [540/727] Loss: 0.4687
+Batch [560/727] Loss: 0.4716
+Batch [580/727] Loss: 0.6125
+Batch [600/727] Loss: 0.7309
+Batch [620/727] Loss: 0.3592
+Batch [640/727] Loss: 0.6772
+Batch [660/727] Loss: 0.7107
+Batch [680/727] Loss: 0.6234
+Batch [700/727] Loss: 0.4848
+Batch [720/727] Loss: 0.6216
+LR after epoch 4: 0.001000
+Epoch [4/20] completed in 8.31 minutes
+Train Loss: 0.5962, Train Acc: 0.8407
+Val Loss: 0.5435, Val Acc: 0.8650
+Early stopping counter: 2/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 5/20 ===
+Batch [20/727] Loss: 0.5835
+Batch [40/727] Loss: 0.6388
+Batch [60/727] Loss: 0.7505
+Batch [80/727] Loss: 0.6555
+Batch [100/727] Loss: 0.5275
+Batch [120/727] Loss: 0.7058
+Batch [140/727] Loss: 0.7731
+Batch [160/727] Loss: 0.7925
+Batch [180/727] Loss: 0.5816
+Batch [200/727] Loss: 0.5275
+Batch [220/727] Loss: 1.3601
+Batch [240/727] Loss: 0.4024
+Batch [260/727] Loss: 0.6943
+Batch [280/727] Loss: 0.4910
+Batch [300/727] Loss: 0.4977
+Batch [320/727] Loss: 0.5331
+Batch [340/727] Loss: 0.6513
+Batch [360/727] Loss: 0.5596
+Batch [380/727] Loss: 0.5132
+Batch [400/727] Loss: 0.6651
+Batch [420/727] Loss: 0.8707
+Batch [440/727] Loss: 0.7177
+Batch [460/727] Loss: 0.6378
+Batch [480/727] Loss: 0.5572
+Batch [500/727] Loss: 0.4477
+Batch [520/727] Loss: 0.6919
+Batch [540/727] Loss: 0.3398
+Batch [560/727] Loss: 0.6579
+Batch [580/727] Loss: 0.4397
+Batch [600/727] Loss: 0.5073
+Batch [620/727] Loss: 0.3501
+Batch [640/727] Loss: 0.7248
+Batch [660/727] Loss: 0.6349
+Batch [680/727] Loss: 0.5709
+Batch [700/727] Loss: 0.5594
+Batch [720/727] Loss: 0.9338
+LR after epoch 5: 0.001000
+Epoch [5/20] completed in 8.32 minutes
+Train Loss: 0.5971, Train Acc: 0.8405
+Val Loss: 0.5281, Val Acc: 0.8756
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 6/20 ===
+Batch [20/727] Loss: 0.4841
+Batch [40/727] Loss: 0.5911
+Batch [60/727] Loss: 0.5072
+Batch [80/727] Loss: 0.6175
+Batch [100/727] Loss: 0.8126
+Batch [120/727] Loss: 0.5022
+Batch [140/727] Loss: 0.4056
+Batch [160/727] Loss: 0.3529
+Batch [180/727] Loss: 0.4638
+Batch [200/727] Loss: 0.9538
+Batch [220/727] Loss: 0.6341
+Batch [240/727] Loss: 0.4296
+Batch [260/727] Loss: 0.3953
+Batch [280/727] Loss: 0.4070
+Batch [300/727] Loss: 0.7504
+Batch [320/727] Loss: 0.3436
+Batch [340/727] Loss: 0.3799
+Batch [360/727] Loss: 0.6674
+Batch [380/727] Loss: 0.6101
+Batch [400/727] Loss: 0.4699
+Batch [420/727] Loss: 0.3994
+Batch [440/727] Loss: 0.5792
+Batch [460/727] Loss: 0.7409
+Batch [480/727] Loss: 0.3850
+Batch [500/727] Loss: 0.5646
+Batch [520/727] Loss: 0.5448
+Batch [540/727] Loss: 0.4285
+Batch [560/727] Loss: 0.4845
+Batch [580/727] Loss: 0.9569
+Batch [600/727] Loss: 0.3680
+Batch [620/727] Loss: 0.6295
+Batch [640/727] Loss: 0.4495
+Batch [660/727] Loss: 0.3326
+Batch [680/727] Loss: 0.6030
+Batch [700/727] Loss: 1.0873
+Batch [720/727] Loss: 0.6696
+LR after epoch 6: 0.001000
+Epoch [6/20] completed in 9.50 minutes
+Train Loss: 0.5901, Train Acc: 0.8487
+Val Loss: 0.5185, Val Acc: 0.8739
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 7/20 ===
+Batch [20/727] Loss: 0.8110
+Batch [40/727] Loss: 0.5775
+Batch [60/727] Loss: 0.4596
+Batch [80/727] Loss: 0.6830
+Batch [100/727] Loss: 0.6786
+Batch [120/727] Loss: 0.5530
+Batch [140/727] Loss: 0.5984
+Batch [160/727] Loss: 0.5351
+Batch [180/727] Loss: 0.4542
+Batch [200/727] Loss: 0.4518
+Batch [220/727] Loss: 0.3809
+Batch [240/727] Loss: 0.3708
+Batch [260/727] Loss: 0.7029
+Batch [280/727] Loss: 0.5764
+Batch [300/727] Loss: 0.3748
+Batch [320/727] Loss: 0.4217
+Batch [340/727] Loss: 0.4980
+Batch [360/727] Loss: 0.8253
+Batch [380/727] Loss: 0.6540
+Batch [400/727] Loss: 0.4652
+Batch [420/727] Loss: 0.7431
+Batch [440/727] Loss: 0.6588
+Batch [460/727] Loss: 0.6304
+Batch [480/727] Loss: 0.4603
+Batch [500/727] Loss: 0.5931
+Batch [520/727] Loss: 0.4253
+Batch [540/727] Loss: 0.4840
+Batch [560/727] Loss: 0.5688
+Batch [580/727] Loss: 0.5059
+Batch [600/727] Loss: 0.8992
+Batch [620/727] Loss: 0.4931
+Batch [640/727] Loss: 0.3900
+Batch [660/727] Loss: 0.7463
+Batch [680/727] Loss: 0.5984
+Batch [700/727] Loss: 0.8072
+Batch [720/727] Loss: 0.4750
+LR after epoch 7: 0.001000
+Epoch [7/20] completed in 8.58 minutes
+Train Loss: 0.5864, Train Acc: 0.8456
+Val Loss: 0.5217, Val Acc: 0.8806
+Early stopping counter: 1/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 8/20 ===
+Batch [20/727] Loss: 0.6302
+Batch [40/727] Loss: 0.6304
+Batch [60/727] Loss: 0.8243
+Batch [80/727] Loss: 0.7586
+Batch [100/727] Loss: 0.5409
+Batch [120/727] Loss: 0.9571
+Batch [140/727] Loss: 0.5785
+Batch [160/727] Loss: 0.5332
+Batch [180/727] Loss: 0.4252
+Batch [200/727] Loss: 0.4601
+Batch [220/727] Loss: 0.7355
+Batch [240/727] Loss: 0.6702
+Batch [260/727] Loss: 0.8163
+Batch [280/727] Loss: 0.2619
+Batch [300/727] Loss: 0.6596
+Batch [320/727] Loss: 0.4724
+Batch [340/727] Loss: 0.5135
+Batch [360/727] Loss: 0.4696
+Batch [380/727] Loss: 0.4795
+Batch [400/727] Loss: 0.4878
+Batch [420/727] Loss: 0.6305
+Batch [440/727] Loss: 0.6517
+Batch [460/727] Loss: 0.2900
+Batch [480/727] Loss: 0.7563
+Batch [500/727] Loss: 0.3521
+Batch [520/727] Loss: 0.6830
+Batch [540/727] Loss: 0.2965
+Batch [560/727] Loss: 0.4135
+Batch [580/727] Loss: 0.3827
+Batch [600/727] Loss: 0.3053
+Batch [620/727] Loss: 0.3900
+Batch [640/727] Loss: 0.6822
+Batch [660/727] Loss: 0.5597
+Batch [680/727] Loss: 0.4728
+Batch [700/727] Loss: 0.5331
+Batch [720/727] Loss: 0.3663
+LR after epoch 8: 0.001000
+Epoch [8/20] completed in 9.52 minutes
+Train Loss: 0.5837, Train Acc: 0.8476
+Val Loss: 0.5135, Val Acc: 0.8689
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 9/20 ===
+Batch [20/727] Loss: 0.6408
+Batch [40/727] Loss: 0.8016
+Batch [60/727] Loss: 0.6248
+Batch [80/727] Loss: 0.5226
+Batch [100/727] Loss: 0.5813
+Batch [120/727] Loss: 0.5220
+Batch [140/727] Loss: 0.3042
+Batch [160/727] Loss: 0.3248
+Batch [180/727] Loss: 0.6164
+Batch [200/727] Loss: 0.4150
+Batch [220/727] Loss: 0.4875
+Batch [240/727] Loss: 0.6411
+Batch [260/727] Loss: 0.3955
+Batch [280/727] Loss: 0.5684
+Batch [300/727] Loss: 0.3711
+Batch [320/727] Loss: 0.3453
+Batch [340/727] Loss: 0.5199
+Batch [360/727] Loss: 0.4142
+Batch [380/727] Loss: 0.6294
+Batch [400/727] Loss: 0.7558
+Batch [420/727] Loss: 0.5648
+Batch [440/727] Loss: 0.4267
+Batch [460/727] Loss: 0.4642
+Batch [480/727] Loss: 0.6849
+Batch [500/727] Loss: 0.5615
+Batch [520/727] Loss: 0.3450
+Batch [540/727] Loss: 0.4031
+Batch [560/727] Loss: 0.5879
+Batch [580/727] Loss: 0.6271
+Batch [600/727] Loss: 0.4070
+Batch [620/727] Loss: 0.4630
+Batch [640/727] Loss: 0.5937
+Batch [660/727] Loss: 0.5488
+Batch [680/727] Loss: 0.9160
+Batch [700/727] Loss: 0.3615
+Batch [720/727] Loss: 0.7400
+LR after epoch 9: 0.001000
+Epoch [9/20] completed in 8.29 minutes
+Train Loss: 0.5705, Train Acc: 0.8517
+Val Loss: 0.4859, Val Acc: 0.8894
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 10/20 ===
+Batch [20/727] Loss: 0.3192
+Batch [40/727] Loss: 0.4010
+Batch [60/727] Loss: 0.4964
+Batch [80/727] Loss: 0.3393
+Batch [100/727] Loss: 0.4383
+Batch [120/727] Loss: 0.5006
+Batch [140/727] Loss: 0.7355
+Batch [160/727] Loss: 0.3343
+Batch [180/727] Loss: 0.5193
+Batch [200/727] Loss: 0.6722
+Batch [220/727] Loss: 0.4701
+Batch [240/727] Loss: 0.5582
+Batch [260/727] Loss: 0.5870
+Batch [280/727] Loss: 0.3977
+Batch [300/727] Loss: 0.5321
+Batch [320/727] Loss: 0.4919
+Batch [340/727] Loss: 0.3656
+Batch [360/727] Loss: 0.3563
+Batch [380/727] Loss: 0.5404
+Batch [400/727] Loss: 0.3929
+Batch [420/727] Loss: 0.6215
+Batch [440/727] Loss: 0.7832
+Batch [460/727] Loss: 0.4757
+Batch [480/727] Loss: 0.5202
+Batch [500/727] Loss: 0.3458
+Batch [520/727] Loss: 0.6214
+Batch [540/727] Loss: 0.4369
+Batch [560/727] Loss: 0.5507
+Batch [580/727] Loss: 0.5045
+Batch [600/727] Loss: 0.7403
+Batch [620/727] Loss: 0.4062
+Batch [640/727] Loss: 0.7402
+Batch [660/727] Loss: 0.9318
+Batch [680/727] Loss: 0.8491
+Batch [700/727] Loss: 0.4368
+Batch [720/727] Loss: 0.6760
+LR after epoch 10: 0.001000
+Epoch [10/20] completed in 8.24 minutes
+Train Loss: 0.5578, Train Acc: 0.8587
+Val Loss: 0.4858, Val Acc: 0.8850
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 11/20 ===
+Batch [20/727] Loss: 0.3912
+Batch [40/727] Loss: 0.3716
+Batch [60/727] Loss: 0.4716
+Batch [80/727] Loss: 0.7063
+Batch [100/727] Loss: 0.3662
+Batch [120/727] Loss: 0.6057
+Batch [140/727] Loss: 0.4798
+Batch [160/727] Loss: 0.4699
+Batch [180/727] Loss: 0.5225
+Batch [200/727] Loss: 0.9820
+Batch [220/727] Loss: 0.7176
+Batch [240/727] Loss: 0.4800
+Batch [260/727] Loss: 0.5572
+Batch [280/727] Loss: 0.5774
+Batch [300/727] Loss: 0.3190
+Batch [320/727] Loss: 0.3259
+Batch [340/727] Loss: 0.5023
+Batch [360/727] Loss: 0.4552
+Batch [380/727] Loss: 0.5196
+Batch [400/727] Loss: 0.6991
+Batch [420/727] Loss: 0.5205
+Batch [440/727] Loss: 0.5588
+Batch [460/727] Loss: 0.5662
+Batch [480/727] Loss: 0.5744
+Batch [500/727] Loss: 0.3879
+Batch [520/727] Loss: 0.5121
+Batch [540/727] Loss: 0.5921
+Batch [560/727] Loss: 0.6897
+Batch [580/727] Loss: 0.8367
+Batch [600/727] Loss: 0.3917
+Batch [620/727] Loss: 0.6617
+Batch [640/727] Loss: 0.2930
+Batch [660/727] Loss: 0.6368
+Batch [680/727] Loss: 0.4942
+Batch [700/727] Loss: 0.5166
+Batch [720/727] Loss: 0.5509
+LR after epoch 11: 0.001000
+Epoch [11/20] completed in 8.25 minutes
+Train Loss: 0.5477, Train Acc: 0.8623
+Val Loss: 0.4754, Val Acc: 0.8878
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 12/20 ===
+Batch [20/727] Loss: 0.5141
+Batch [40/727] Loss: 0.5727
+Batch [60/727] Loss: 0.4269
+Batch [80/727] Loss: 0.4728
+Batch [100/727] Loss: 0.7234
+Batch [120/727] Loss: 0.3640
+Batch [140/727] Loss: 0.7374
+Batch [160/727] Loss: 0.3723
+Batch [180/727] Loss: 0.5183
+Batch [200/727] Loss: 0.7509
+Batch [220/727] Loss: 1.1690
+Batch [240/727] Loss: 0.5094
+Batch [260/727] Loss: 0.7187
+Batch [280/727] Loss: 0.4286
+Batch [300/727] Loss: 0.5389
+Batch [320/727] Loss: 0.8155
+Batch [340/727] Loss: 0.5636
+Batch [360/727] Loss: 0.7429
+Batch [380/727] Loss: 0.7366
+Batch [400/727] Loss: 0.4149
+Batch [420/727] Loss: 0.5611
+Batch [440/727] Loss: 0.3689
+Batch [460/727] Loss: 0.3725
+Batch [480/727] Loss: 0.3636
+Batch [500/727] Loss: 0.5177
+Batch [520/727] Loss: 0.5143
+Batch [540/727] Loss: 0.8829
+Batch [560/727] Loss: 0.5643
+Batch [580/727] Loss: 0.5791
+Batch [600/727] Loss: 0.5056
+Batch [620/727] Loss: 0.5448
+Batch [640/727] Loss: 0.3328
+Batch [660/727] Loss: 0.5032
+Batch [680/727] Loss: 0.4406
+Batch [700/727] Loss: 0.4872
+Batch [720/727] Loss: 0.5540
+LR after epoch 12: 0.001000
+Epoch [12/20] completed in 8.29 minutes
+Train Loss: 0.5403, Train Acc: 0.8684
+Val Loss: 0.4683, Val Acc: 0.8939
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 13/20 ===
+Batch [20/727] Loss: 0.5645
+Batch [40/727] Loss: 0.3796
+Batch [60/727] Loss: 0.4066
+Batch [80/727] Loss: 0.4482
+Batch [100/727] Loss: 0.5101
+Batch [120/727] Loss: 0.6333
+Batch [140/727] Loss: 0.5606
+Batch [160/727] Loss: 0.8304
+Batch [180/727] Loss: 0.7754
+Batch [200/727] Loss: 0.5337
+Batch [220/727] Loss: 0.7088
+Batch [240/727] Loss: 0.5629
+Batch [260/727] Loss: 0.6455
+Batch [280/727] Loss: 0.4394
+Batch [300/727] Loss: 0.5205
+Batch [320/727] Loss: 0.3406
+Batch [340/727] Loss: 0.3104
+Batch [360/727] Loss: 0.3570
+Batch [380/727] Loss: 0.3913
+Batch [400/727] Loss: 1.0358
+Batch [420/727] Loss: 0.3575
+Batch [440/727] Loss: 0.5747
+Batch [460/727] Loss: 0.3899
+Batch [480/727] Loss: 0.8898
+Batch [500/727] Loss: 0.6182
+Batch [520/727] Loss: 0.4387
+Batch [540/727] Loss: 0.4143
+Batch [560/727] Loss: 0.4980
+Batch [580/727] Loss: 0.4581
+Batch [600/727] Loss: 0.6436
+Batch [620/727] Loss: 1.0542
+Batch [640/727] Loss: 0.4576
+Batch [660/727] Loss: 0.6228
+Batch [680/727] Loss: 0.3952
+Batch [700/727] Loss: 0.4516
+Batch [720/727] Loss: 0.3815
+LR after epoch 13: 0.001000
+Epoch [13/20] completed in 8.26 minutes
+Train Loss: 0.5289, Train Acc: 0.8738
+Val Loss: 0.4748, Val Acc: 0.8933
+Early stopping counter: 1/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 14/20 ===
+Batch [20/727] Loss: 0.4805
+Batch [40/727] Loss: 0.4971
+Batch [60/727] Loss: 0.4426
+Batch [80/727] Loss: 0.4662
+Batch [100/727] Loss: 0.4834
+Batch [120/727] Loss: 0.4843
+Batch [140/727] Loss: 0.3547
+Batch [160/727] Loss: 0.4888
+Batch [180/727] Loss: 0.6566
+Batch [200/727] Loss: 0.4361
+Batch [220/727] Loss: 0.3964
+Batch [240/727] Loss: 0.6003
+Batch [260/727] Loss: 0.7051
+Batch [280/727] Loss: 0.4843
+Batch [300/727] Loss: 0.5098
+Batch [320/727] Loss: 0.7529
+Batch [340/727] Loss: 0.4451
+Batch [360/727] Loss: 0.7131
+Batch [380/727] Loss: 0.4365
+Batch [400/727] Loss: 0.6645
+Batch [420/727] Loss: 0.4314
+Batch [440/727] Loss: 0.9334
+Batch [460/727] Loss: 0.5634
+Batch [480/727] Loss: 0.4687
+Batch [500/727] Loss: 0.4167
+Batch [520/727] Loss: 1.0477
+Batch [540/727] Loss: 0.5875
+Batch [560/727] Loss: 0.5195
+Batch [580/727] Loss: 0.4568
+Batch [600/727] Loss: 0.3693
+Batch [620/727] Loss: 0.5362
+Batch [640/727] Loss: 0.6830
+Batch [660/727] Loss: 0.3006
+Batch [680/727] Loss: 0.5347
+Batch [700/727] Loss: 0.6083
+Batch [720/727] Loss: 0.4834
+LR after epoch 14: 0.001000
+Epoch [14/20] completed in 8.24 minutes
+Train Loss: 0.5324, Train Acc: 0.8679
+Val Loss: 0.4669, Val Acc: 0.8989
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 15/20 ===
+Batch [20/727] Loss: 0.7268
+Batch [40/727] Loss: 0.5693
+Batch [60/727] Loss: 0.4398
+Batch [80/727] Loss: 0.6621
+Batch [100/727] Loss: 0.2856
+Batch [120/727] Loss: 0.2877
+Batch [140/727] Loss: 0.7494
+Batch [160/727] Loss: 1.1028
+Batch [180/727] Loss: 0.4551
+Batch [200/727] Loss: 0.7491
+Batch [220/727] Loss: 0.3768
+Batch [240/727] Loss: 0.4753
+Batch [260/727] Loss: 0.6553
+Batch [280/727] Loss: 0.2952
+Batch [300/727] Loss: 0.5508
+Batch [320/727] Loss: 0.6076
+Batch [340/727] Loss: 0.4420
+Batch [360/727] Loss: 0.3950
+Batch [380/727] Loss: 0.6165
+Batch [400/727] Loss: 0.4959
+Batch [420/727] Loss: 0.3901
+Batch [440/727] Loss: 0.5959
+Batch [460/727] Loss: 0.7281
+Batch [480/727] Loss: 0.6657
+Batch [500/727] Loss: 0.3850
+Batch [520/727] Loss: 0.4983
+Batch [540/727] Loss: 0.3629
+Batch [560/727] Loss: 0.3228
+Batch [580/727] Loss: 0.7436
+Batch [600/727] Loss: 0.6341
+Batch [620/727] Loss: 0.5435
+Batch [640/727] Loss: 0.4758
+Batch [660/727] Loss: 0.6385
+Batch [680/727] Loss: 0.3814
+Batch [700/727] Loss: 0.3338
+Batch [720/727] Loss: 0.6170
+LR after epoch 15: 0.001000
+Epoch [15/20] completed in 8.25 minutes
+Train Loss: 0.5307, Train Acc: 0.8732
+Val Loss: 0.4863, Val Acc: 0.8928
+Early stopping counter: 1/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 16/20 ===
+Batch [20/727] Loss: 0.5540
+Batch [40/727] Loss: 0.4230
+Batch [60/727] Loss: 0.4893
+Batch [80/727] Loss: 0.7092
+Batch [100/727] Loss: 0.7719
+Batch [120/727] Loss: 0.2921
+Batch [140/727] Loss: 0.7098
+Batch [160/727] Loss: 0.7124
+Batch [180/727] Loss: 0.2720
+Batch [200/727] Loss: 0.5200
+Batch [220/727] Loss: 0.5922
+Batch [240/727] Loss: 0.8991
+Batch [260/727] Loss: 0.5136
+Batch [280/727] Loss: 0.8465
+Batch [300/727] Loss: 0.5136
+Batch [320/727] Loss: 0.5251
+Batch [340/727] Loss: 0.4004
+Batch [360/727] Loss: 0.5389
+Batch [380/727] Loss: 0.5952
+Batch [400/727] Loss: 0.7555
+Batch [420/727] Loss: 0.3919
+Batch [440/727] Loss: 0.2744
+Batch [460/727] Loss: 0.4292
+Batch [480/727] Loss: 0.4091
+Batch [500/727] Loss: 0.3104
+Batch [520/727] Loss: 0.4226
+Batch [540/727] Loss: 0.3235
+Batch [560/727] Loss: 0.8211
+Batch [580/727] Loss: 0.3981
+Batch [600/727] Loss: 0.7149
+Batch [620/727] Loss: 0.5232
+Batch [640/727] Loss: 0.7201
+Batch [660/727] Loss: 0.3751
+Batch [680/727] Loss: 0.8718
+Batch [700/727] Loss: 0.5793
+Batch [720/727] Loss: 0.5405
+LR after epoch 16: 0.001000
+Epoch [16/20] completed in 8.25 minutes
+Train Loss: 0.5319, Train Acc: 0.8689
+Val Loss: 0.4751, Val Acc: 0.8956
+Early stopping counter: 2/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 17/20 ===
+Batch [20/727] Loss: 0.4126
+Batch [40/727] Loss: 0.2478
+Batch [60/727] Loss: 0.5026
+Batch [80/727] Loss: 0.6414
+Batch [100/727] Loss: 0.3831
+Batch [120/727] Loss: 0.4090
+Batch [140/727] Loss: 0.7257
+Batch [160/727] Loss: 0.6500
+Batch [180/727] Loss: 0.3210
+Batch [200/727] Loss: 0.7260
+Batch [220/727] Loss: 0.5196
+Batch [240/727] Loss: 0.4347
+Batch [260/727] Loss: 0.6148
+Batch [280/727] Loss: 0.6309
+Batch [300/727] Loss: 0.4939
+Batch [320/727] Loss: 0.7734
+Batch [340/727] Loss: 0.4794
+Batch [360/727] Loss: 0.3840
+Batch [380/727] Loss: 0.4076
+Batch [400/727] Loss: 0.4689
+Batch [420/727] Loss: 0.6260
+Batch [440/727] Loss: 0.5207
+Batch [460/727] Loss: 0.4092
+Batch [480/727] Loss: 0.5688
+Batch [500/727] Loss: 0.3160
+Batch [520/727] Loss: 0.3660
+Batch [540/727] Loss: 0.3586
+Batch [560/727] Loss: 0.6102
+Batch [580/727] Loss: 0.5159
+Batch [600/727] Loss: 0.3731
+Batch [620/727] Loss: 0.4085
+Batch [640/727] Loss: 0.9122
+Batch [660/727] Loss: 0.3141
+Batch [680/727] Loss: 0.2934
+Batch [700/727] Loss: 0.3442
+Batch [720/727] Loss: 1.0353
+LR after epoch 17: 0.001000
+Epoch [17/20] completed in 8.24 minutes
+Train Loss: 0.5198, Train Acc: 0.8763
+Val Loss: 0.4779, Val Acc: 0.8933
+Early stopping counter: 3/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 18/20 ===
+Batch [20/727] Loss: 0.3303
+Batch [40/727] Loss: 0.4733
+Batch [60/727] Loss: 0.5616
+Batch [80/727] Loss: 0.4409
+Batch [100/727] Loss: 0.7487
+Batch [120/727] Loss: 0.7562
+Batch [140/727] Loss: 0.3922
+Batch [160/727] Loss: 0.7459
+Batch [180/727] Loss: 0.5650
+Batch [200/727] Loss: 0.4935
+Batch [220/727] Loss: 0.4492
+Batch [240/727] Loss: 0.3100
+Batch [260/727] Loss: 0.4860
+Batch [280/727] Loss: 0.5286
+Batch [300/727] Loss: 0.4081
+Batch [320/727] Loss: 0.4402
+Batch [340/727] Loss: 0.3813
+Batch [360/727] Loss: 0.2992
+Batch [380/727] Loss: 0.4990
+Batch [400/727] Loss: 0.3750
+Batch [420/727] Loss: 0.4896
+Batch [440/727] Loss: 0.3344
+Batch [460/727] Loss: 0.2633
+Batch [480/727] Loss: 0.5439
+Batch [500/727] Loss: 0.4063
+Batch [520/727] Loss: 0.3338
+Batch [540/727] Loss: 0.5330
+Batch [560/727] Loss: 0.4816
+Batch [580/727] Loss: 0.4566
+Batch [600/727] Loss: 0.6807
+Batch [620/727] Loss: 0.3589
+Batch [640/727] Loss: 0.4504
+Batch [660/727] Loss: 0.5161
+Batch [680/727] Loss: 0.3411
+Batch [700/727] Loss: 0.4672
+Batch [720/727] Loss: 0.3083
+LR after epoch 18: 0.000500
+Epoch [18/20] completed in 8.24 minutes
+Train Loss: 0.4838, Train Acc: 0.8891
+Val Loss: 0.4551, Val Acc: 0.8989
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 19/20 ===
+Batch [20/727] Loss: 0.4855
+Batch [40/727] Loss: 0.6006
+Batch [60/727] Loss: 0.4030
+Batch [80/727] Loss: 0.4743
+Batch [100/727] Loss: 0.5734
+Batch [120/727] Loss: 0.4375
+Batch [140/727] Loss: 0.5338
+Batch [160/727] Loss: 0.4264
+Batch [180/727] Loss: 0.4511
+Batch [200/727] Loss: 0.5384
+Batch [220/727] Loss: 0.3601
+Batch [240/727] Loss: 0.4132
+Batch [260/727] Loss: 0.3770
+Batch [280/727] Loss: 0.3696
+Batch [300/727] Loss: 0.7672
+Batch [320/727] Loss: 0.3599
+Batch [340/727] Loss: 0.4684
+Batch [360/727] Loss: 0.3209
+Batch [380/727] Loss: 0.4562
+Batch [400/727] Loss: 0.8200
+Batch [420/727] Loss: 0.3349
+Batch [440/727] Loss: 0.4599
+Batch [460/727] Loss: 0.6051
+Batch [480/727] Loss: 0.5877
+Batch [500/727] Loss: 0.3575
+Batch [520/727] Loss: 0.5764
+Batch [540/727] Loss: 0.4041
+Batch [560/727] Loss: 0.4506
+Batch [580/727] Loss: 0.4691
+Batch [600/727] Loss: 0.4035
+Batch [620/727] Loss: 0.4214
+Batch [640/727] Loss: 0.5292
+Batch [660/727] Loss: 0.5481
+Batch [680/727] Loss: 0.5013
+Batch [700/727] Loss: 0.2524
+Batch [720/727] Loss: 0.5643
+LR after epoch 19: 0.000500
+Epoch [19/20] completed in 8.25 minutes
+Train Loss: 0.4689, Train Acc: 0.8949
+Val Loss: 0.4567, Val Acc: 0.9050
+Early stopping counter: 1/5
+Plots saved to saved_model_vit_b_16\plots_s1
+
+=== Epoch 20/20 ===
+Batch [20/727] Loss: 0.6793
+Batch [40/727] Loss: 0.6072
+Batch [60/727] Loss: 0.4889
+Batch [80/727] Loss: 0.3674
+Batch [100/727] Loss: 0.3924
+Batch [120/727] Loss: 0.2693
+Batch [140/727] Loss: 0.3222
+Batch [160/727] Loss: 0.4351
+Batch [180/727] Loss: 0.5076
+Batch [200/727] Loss: 0.8220
+Batch [220/727] Loss: 0.5925
+Batch [240/727] Loss: 0.3679
+Batch [260/727] Loss: 0.5187
+Batch [280/727] Loss: 0.5297
+Batch [300/727] Loss: 0.4148
+Batch [320/727] Loss: 0.3786
+Batch [340/727] Loss: 0.3174
+Batch [360/727] Loss: 0.5406
+Batch [380/727] Loss: 0.3035
+Batch [400/727] Loss: 0.4801
+Batch [420/727] Loss: 0.4866
+Batch [440/727] Loss: 0.2972
+Batch [460/727] Loss: 0.5849
+Batch [480/727] Loss: 0.3198
+Batch [500/727] Loss: 0.4126
+Batch [520/727] Loss: 0.6823
+Batch [540/727] Loss: 0.5270
+Batch [560/727] Loss: 0.4503
+Batch [580/727] Loss: 0.8691
+Batch [600/727] Loss: 0.4945
+Batch [620/727] Loss: 0.4016
+Batch [640/727] Loss: 0.5196
+Batch [660/727] Loss: 0.3261
+Batch [680/727] Loss: 0.3808
+Batch [700/727] Loss: 0.4392
+Batch [720/727] Loss: 0.4576
+LR after epoch 20: 0.000500
+Epoch [20/20] completed in 8.26 minutes
+Train Loss: 0.4625, Train Acc: 0.8995
+Val Loss: 0.4499, Val Acc: 0.8978
+Saved best model to saved_model_vit_b_16\best_model_s1.pt
+Plots saved to saved_model_vit_b_16\plots_s1

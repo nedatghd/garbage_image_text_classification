@@ -1,7 +1,7 @@
 {
   "os":  "Windows-10-10.0.26200-SP0",
   "python":  "CPython 3.9.21",
-  "startedAt":  "2026-03-02T06:16:14.744611Z",
+  "startedAt":  "2026-03-02T22:52:23.514792Z",
   "args":  [
     "--epochs",
     "20",
@@ -17,6 +17,8 @@
     "distilbert-base-uncased",
     "--image_backbone",
     "vit_b_16",
+    "--save_dir",
+    "saved_model_learnable_modality_fusion",
     "--stage",
     "s1"
   ],
@@ -37,7 +39,7 @@
   "disk":  {
     "/":  {
       "total":  "230685667328",
-      "used":  "171188436992"
+      "used":  "172425162752"
     }
   },
   "memory":  {
@@ -53,5 +55,5 @@
     }
   ],
   "cudaVersion":  "12.7",
-  "writerId":  "lm5u60knmzeag2ast7ary4woix14y197"
+  "writerId":  "fyq5paggjf9x7hcssz0rk5im256vv9o7"
 }
