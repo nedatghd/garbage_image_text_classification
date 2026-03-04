@@ -145,7 +145,7 @@ python test.py --testdata_dir "garbage_data/CVPR_2024_dataset_Test" --checkpoint
 
 If you use ```train_test_wandb.py``` for Stage 2, the script automatically performs evaluation on the test dataset after training completes.
 This includes logging performance metrics and evaluation results directly to Weights & Biases (W&B).
-
+one wandb log is on GitHub as an example.
 No additional testing command is required when using the W&B pipeline for Stage 2.
 
 Outputs:
@@ -198,9 +198,9 @@ Performance of the `vit_b_16` Backbone Across Fusion Strategies
 ## 📊 Results on Self-Gathered Dataset
 
 
-  Accuracy (%)   Precision (%)   Recall (%)   F1-score (%)
-  -------------- --------------- ------------ --------------
-  93.94          94.36           93.75        93.84
+| Accuracy (%) | Precision (%) | Recall (%) | F1-score (%) |
+|--------------|---------------|------------|--------------|
+| 93.94        | 94.36         | 93.75      | 93.84        |
 
 **Summary:**
 The model achieves strong performance on the self-gathered dataset,
